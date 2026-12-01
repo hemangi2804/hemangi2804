@@ -24,9 +24,7 @@ Curious engineer exploring the world of Data Science, Machine Learning, Generati
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://twitter.com/hemangi_mistari" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="hemangi_mistari" height="30" width="40" /></a>
 <a href="https://linkedin.com/in/https://www.linkedin.com/in/hemangi-m-465621270/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/hemangi-m-465621270/" height="30" width="40" /></a>
-<a href="https://kaggle.com/hemangimistari28" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="hemangimistari28" height="30" width="40" /></a>
 </p>
 
 
