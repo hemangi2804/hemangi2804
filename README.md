@@ -5,9 +5,7 @@ Curious engineer exploring the world of Data Science, Machine Learning, Generati
 <h1 align="center"><strong>Hi 👋, I'm Hemangi</strong></h1>
 
 ### Python | JavaScript | TypeScript | AI/ML Enthusiast 
-<p>
-  <b>Building practical AI, ML, data analytics, and backend solutions for real-world problems.</b>
-</p>
+
 <p>
   <a href="https://github.com/hemangi2804">
     <img src="https://img.shields.io/badge/GitHub-hemangi2804-181717?style=for-the-badge&logo=github" />
