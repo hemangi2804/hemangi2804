@@ -21,23 +21,6 @@ Curious engineer exploring the world of Data Science, Machine Learning, Generati
 </p>
 </div>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=hemangi2804&label=Profile%20views&color=0e75b6&style=flat" alt="hemangi2804" /> </p>
-
-- 🔭 I’m currently working on **Yuktee Lead Service, a backend service built with Go, Redis, PostgreSQL and Docker, focusing on lead claiming, distributed leases and reliable backend services.**
-
-- 🌱 I’m currently learning **Generative AI, LLMs, RAG, LangChain, LangGraph, AI Agents, Go, Docker & Cloud**
-
-- 👯 I’m looking to collaborate on **AI/ML, Generative AI, RAG, and open-source projects**
-
-- 🤝 I’m looking for help with **Generative AI, LLM applications, AI agents, and scalable backend systems**
-
-- 💬 Ask me about **Python, FastAPI, Streamlit, LangChain, LangGraph, Scikit-learn, TensorFlow, PyTorch, Docker, AI/ML, Generative AI, RAG, Embedded Systems, Automation, Go and IoT**
-
-- 📫 How to reach me **hemangimistari187@gmail.com**
-
-- 📄 Know about my experiences [https://drive.google.com/file/d/17sG3qGnXrNKYsqYMpP2KE_AOvva5xlG0/view?usp=sharing](https://drive.google.com/file/d/17sG3qGnXrNKYsqYMpP2KE_AOvva5xlG0/view?usp=sharing)
-
-- ⚡ Fun fact **My curiosity usually starts with a “why?” and ends with a working prototype. 😄**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
