@@ -4,7 +4,7 @@ Curious engineer exploring the world of Data Science, Machine Learning, Generati
 <div align="center">
 <h1 align="center"><strong>Hi 👋, I'm Hemangi</strong></h1>
 
-### Python | Data Science | Generative AI | AI/ML Enthusiast 
+### Python | JavaScript | TypeScript | AI/ML Enthusiast 
 <p>
   <b>Building practical AI, ML, data analytics, and backend solutions for real-world problems.</b>
 </p>
